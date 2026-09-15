@@ -2414,7 +2414,16 @@ export namespace xdr {
       | 'bn254FrMul'
       | 'bn254FrPow'
       | 'bn254FrInv'
-      | 'bn254G1Msm';
+      | 'bn254G1Msm'
+      | 'mlDsa44DecodeVerifyingKey'
+      | 'mlDsa65DecodeVerifyingKey'
+      | 'mlDsa87DecodeVerifyingKey'
+      | 'mlDsa44DecodeSignature'
+      | 'mlDsa65DecodeSignature'
+      | 'mlDsa87DecodeSignature'
+      | 'verifyMlDsa44Sig'
+      | 'verifyMlDsa65Sig'
+      | 'verifyMlDsa87Sig';
 
     readonly value:
       | 0
@@ -2502,7 +2511,16 @@ export namespace xdr {
       | 82
       | 83
       | 84
-      | 85;
+      | 85
+      | 86
+      | 87
+      | 88
+      | 89
+      | 90
+      | 91
+      | 92
+      | 93
+      | 94;
 
     static wasmInsnExec(): ContractCostType;
 
@@ -2675,6 +2693,24 @@ export namespace xdr {
     static bn254FrInv(): ContractCostType;
 
     static bn254G1Msm(): ContractCostType;
+
+    static mlDsa44DecodeVerifyingKey(): ContractCostType;
+
+    static mlDsa65DecodeVerifyingKey(): ContractCostType;
+
+    static mlDsa87DecodeVerifyingKey(): ContractCostType;
+
+    static mlDsa44DecodeSignature(): ContractCostType;
+
+    static mlDsa65DecodeSignature(): ContractCostType;
+
+    static mlDsa87DecodeSignature(): ContractCostType;
+
+    static verifyMlDsa44Sig(): ContractCostType;
+
+    static verifyMlDsa65Sig(): ContractCostType;
+
+    static verifyMlDsa87Sig(): ContractCostType;
   }
 
   class ConfigSettingId {
