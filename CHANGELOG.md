@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Added
+* XDR definitions updated for Protocol 30 / CAP-0087 (ML-DSA signature verification host functions): new `ContractCostType` values `MlDsa44DecodeVerifyingKey`–`VerifyMlDsa87Sig` (86–94), gated behind the `CAP_0087_ML_DSA` feature in the regen (next channel only).
+
 ## [`v15.0.0`](https://github.com/stellar/js-stellar-base/compare/v14.1.0...v15.0.0): Protocol 26
 
 **[Migration Guide](docs/migration-guide/v15.md)** — step-by-step upgrade instructions with code examples and severity ratings.
